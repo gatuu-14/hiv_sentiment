@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Stored Sentiment Records</h2>
+<table border="1" cellpadding="5">
+    <tr>
+        <th>Text</th>
+        <th>Prediction</th>
+        <th>Date</th>
+    </tr>
+    {% for record in records %}
+    <tr>
+        <td>{{ record.text }}</td>
+        <td>{{ record.prediction }}</td>
+        <td>{{ record.created_at }}</td>
+    </tr>
+    {% endfor %}
+</table>
+{% endblock %}

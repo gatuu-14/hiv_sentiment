@@ -1,0 +1,74 @@
+/* ===== Sidebar Layout Styles ===== */
+.wrapper {
+    display: flex;
+    width: 100%;
+    align-items: stretch;
+}
+
+/* Sidebar */
+#sidebar {
+    min-width: 220px;
+    max-width: 220px;
+    background: #2c3e50;
+    color: #fff;
+    transition: all 0.3s;
+    height: 100vh;
+    position: fixed;
+    left: 0;
+    top: 0;
+    overflow-y: auto;
+}
+
+#sidebar h2 {
+    padding: 15px;
+    margin: 0;
+    background: #1abc9c;
+    font-size: 18px;
+    text-align: center;
+}
+
+#sidebar ul {
+    padding: 0;
+    list-style: none;
+    margin: 0;
+}
+
+#sidebar ul li {
+    padding: 12px 20px;
+    border-bottom: 1px solid #34495e;
+}
+
+#sidebar ul li a {
+    color: #ecf0f1;
+    text-decoration: none;
+    display: block;
+}
+
+#sidebar ul li a:hover {
+    background: #16a085;
+    color: #fff;
+    border-radius: 4px;
+}
+
+/* Content */
+#content {
+    width: 100%;
+    padding: 20px;
+    margin-left: 220px; /* equal to sidebar width */
+    transition: all 0.3s;
+    background: #f4f6f9;
+    min-height: 100vh;
+}
+
+/* Responsive Sidebar */
+@media (max-width: 768px) {
+    #sidebar {
+        margin-left: -220px;
+    }
+    #sidebar.active {
+        margin-left: 0;
+    }
+    #content {
+        margin-left: 0;
+    }
+}

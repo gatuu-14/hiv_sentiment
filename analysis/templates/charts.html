@@ -1,0 +1,6 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Sentiment Dashboard</h2>
+<p>This chart shows the distribution of positive, negative, and neutral sentiments collected so far.</p>
+<img src="data:image/png;base64,{{ data }}" alt="Sentiment Chart"/>
+{% endblock %}
